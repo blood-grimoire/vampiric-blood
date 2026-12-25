@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="Vampiric Blood" width="280"></p>
+
 # Vampiric Blood
 
 **Status:** PROPOSED — named and mapped
